@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kuntimaddis Family Tree</title>
+
+<style>
+
+/* General page */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background: white;
+    color: #222;
+    margin: 10px;
+}
+
+/* Heading */
+h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Tree container */
+.tree {
+    padding: 5px;
+    overflow: auto;
+}
+
+/* Remove default list formatting */
+.tree ul {
+    list-style: none;
+    margin: 0;
+    padding-left: 22px;
+}
+
+.tree li {
+    list-style: none;
+    margin: 0;
+    padding: 2px 0;
+    white-space: nowrap;
+}
+
+/* Expandable branch */
+.tree details {
+    margin: 0;
+    padding: 0;
+}
+
+/* Clickable person */
+.tree summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: fit-content;
+}
+
+.tree summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Plus/minus box */
+.tree summary::before {
+    content: "+";
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 12px;
+    height: 12px;
+    border: 1px solid #888;
+    background: white;
+    color: #444;
+    font-size: 11px;
+    font-weight: bold;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.tree details[open] > summary::before {
+    content: "−";
+}
+
+/* Folder and document icons */
+.folder,
+.file {
+    font-size: 16px;
+    line-height: 16px;
+}
+
+/* Person name */
+.member {
+    color: #222;
+    font-size: 14px;
+}
+
+/* Additional details */
+.person-details {
+    color: #777;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+/* Leaf nodes */
+.leaf {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: fit-content;
+}
+
+/* Hover */
+.tree summary:hover .member,
+.tree .leaf:hover .member {
+    background: #e8f1fc;
+}
+
+</style>
+</head>
+
+<body>
+
+<h3 id="treeHeading"></h3>
+
+<div class="tree">
+    <ul id="familyTree"></ul>
+</div>
+
+<!-- Load family data -->
+<script src="kuntimaddi-familydata.js"></script>
+
+<script>
+
+/* Display heading */
+document.getElementById("treeHeading").textContent =
+    familyTree.name + " " + familyTree.note;
+
+
+/* Create one family member */
+function createPerson(person, parentList, depth) {
+
+    const li = document.createElement("li");
+
+    const hasChildren =
+        Array.isArray(person.children) &&
+        person.children.length > 0;
+
+    if (hasChildren) {
+
+        const details = document.createElement("details");
+
+        // Initially expand the first two levels
+        if (depth < 2) {
+            details.open = true;
+        }
+
+        const summary = document.createElement("summary");
+
+        const folder = document.createElement("span");
+        folder.className = "folder";
+        folder.textContent = "📁";
+
+        const name = document.createElement("span");
+        name.className = "member";
+        name.textContent =
+            person.generation + " - " + person.name;
+
+        summary.appendChild(folder);
+        summary.appendChild(name);
+
+        // Additional information
+        if (person.details) {
+            const info = document.createElement("span");
+            info.className = "person-details";
+            info.textContent = "(" + person.details + ")";
+            summary.appendChild(info);
+        }
+
+        details.appendChild(summary);
+
+        // Create child list
+        const childList = document.createElement("ul");
+
+        person.children.forEach(child => {
+            createPerson(child, childList, depth + 1);
+        });
+
+        details.appendChild(childList);
+
+        li.appendChild(details);
+
+    } else {
+
+        // Person without children
+        const leaf = document.createElement("div");
+        leaf.className = "leaf";
+
+        const file = document.createElement("span");
+        file.className = "file";
+        file.textContent = "📄";
+
+        const name = document.createElement("span");
+        name.className = "member";
+        name.textContent =
+            person.generation + " - " + person.name;
+
+        leaf.appendChild(file);
+        leaf.appendChild(name);
+
+        if (person.details) {
+            const info = document.createElement("span");
+            info.className = "person-details";
+            info.textContent = "(" + person.details + ")";
+            leaf.appendChild(info);
+        }
+
+        li.appendChild(leaf);
+    }
+
+    parentList.appendChild(li);
+}
+
+
+/* Build the complete family tree */
+const treeContainer = document.getElementById("familyTree");
+
+createPerson(familyTree.person, treeContainer, 0);
+
+</script>
+
+</body>
+</html>
