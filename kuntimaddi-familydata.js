@@ -1,5 +1,7 @@
 
 const familyTree = {
+    info: "Sri Sajjaganta Ranganath Swamy is inti daivam for Kuntimaddi familes. It seems it was a practice to name the first son as Ranganatha. So, you will see lot of occurences of this name.",
+    temple: "Sri Sajjaganta Ranganath Swamy Devalayam is a historic Vaishnavite temple in Guddipalli, Andhra Pradesh.",
     name: "We start with Sri Narasimhachar...",
     note: "No information about his predecessors.",
 
@@ -62,22 +64,119 @@ const familyTree = {
                                                         id: 9,
                                                         generation: 7,
                                                         name: "Sri Sajjaganti Rangachar",
-                                                        details: "Wives: Raagamma, Aamudala Lakshamma"
+                                                        details: "Wives: Raagamma, Aamudala Lakshamma",
+
+                                                        children: [
+                                                            {
+                                                                id: 10,
+                                                                generation: 8,
+                                                                name: "Smt Vangipuram Lakshmidevamma",
+                                                                details: "from Raagamma"
+                                                            },
+                                                            {
+                                                                id: 11,
+                                                                generation: 8,
+                                                                name: "Smt Goddumari Sitamma",
+                                                                details: "from Raagamma"
+                                                            },
+                                                            {
+                                                                id: 12,
+                                                                generation: 8,
+                                                                name: "Sri Rangachar (Naagasamudram)",
+                                                                details: "from Aamudala Lakshamma",
+
+                                                                children: [
+                                                                    {
+                                                                        id: 13,
+                                                                        generation: 9,
+                                                                        name: "Sri Krishnamacharyulu",
+                                                                        details: "",
+
+                                                                        children: [
+                                                                            {
+                                                                                id: 14,
+                                                                                generation: 10,
+                                                                                name: "Sri Ranga Saayi",
+                                                                                details: ""
+                                                                            },
+                                                                            {
+                                                                                id: 15,
+                                                                                generation: 10,
+                                                                                name: "Sri Srinivasa",
+                                                                                details: ""
+                                                                            },                                                                              
+                                                                            {
+                                                                                id: 16,
+                                                                                generation: 10,
+                                                                                name: "Padmaja",
+                                                                                details: ""
+                                                                            },                                                                                                                                                    
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        id: 17,
+                                                                        generation: 9,
+                                                                        name: "Sri Ranganatham",
+                                                                        details: "",
+                                                                        
+                                                                        children: [
+                                                                            {
+                                                                                id: 18,
+                                                                                generation: 10,
+                                                                                name: "Sri Varadaraaj",
+                                                                                details: ""
+                                                                            },                                                                             
+                                                                        ]
+                                                                    },                                                                   
+                                                                    {
+                                                                        id: 19,
+                                                                        generation: 9,
+                                                                        name: "Sri Raaghava",
+                                                                        details: ""
+                                                                    },                                                                   
+                                                                    {
+                                                                        id: 20,
+                                                                        generation: 9,
+                                                                        name: "Smt Rajamma",
+                                                                        details: ""
+                                                                    },                                                                   
+                                                                    {
+                                                                        id: 21,
+                                                                        generation: 9,
+                                                                        name: "Smt Indiramma",
+                                                                        details: ""
+                                                                    },                                                                   
+                                                                    {
+                                                                        id: 22,
+                                                                        generation: 9,
+                                                                        name: "Smt Alivelu",
+                                                                        details: ""
+                                                                    },                                                                   
+
+                                                                ]                                                                
+                                                            },
+                                                            {
+                                                                id: 23,
+                                                                generation: 8,
+                                                                name: "Smt Prabandam Raagamma",
+                                                                details: "from Aamudala Lakshamma",                                                              
+                                                            }
+                                                        ]
                                                     },                                                
                                                     {
-                                                        id: 10,
+                                                        id: 24,
                                                         generation: 7,
                                                         name: "Sri Desikachar",
                                                         details: ""
                                                     },                                                
                                                     {
-                                                        id: 11,
+                                                        id: 25,
                                                         generation: 7,
                                                         name: "Smt Singamma",
                                                         details: ""
                                                     },
                                                     {
-                                                        id: 12,
+                                                        id: 26,
                                                         generation: 7,
                                                         name: "Smt Seshamma",
                                                         details: ""
@@ -91,13 +190,13 @@ const familyTree = {
                         ]
                     },
                     {
-                        id: 13,
+                        id: 27,
                         generation: 3,
                         name: "Sri Rangachar",
                         details: "",
                         children: [
                             {
-                                id: 5,
+                                id: 28,
                                 generation: 4,
                                 name: "Smt Prabandam Singamma",
                                 details: ""
@@ -108,7 +207,7 @@ const familyTree = {
             },
 
             {
-                id: 14,
+                id: 29,
                 generation: 2,
                 name: "Sri Raaghavachar",
                 details: "",
@@ -116,7 +215,7 @@ const familyTree = {
                 children: [
 
                     {
-                        id: 15,
+                        id: 30,
                         generation: 3,
                         name: "Sri Venkatachar",
                         details: "",
@@ -124,7 +223,7 @@ const familyTree = {
                     },
 
                     {
-                        id: 16,
+                        id: 31,
                         generation: 3,
                         name: "Sri Ramachandrachar",
                         details: "",
@@ -132,7 +231,7 @@ const familyTree = {
                         children: [
 
                             {
-                                id: 17,
+                                id: 32,
                                 generation: 4,
                                 name: "Sri Krishnamachar",
                                 details: "",
@@ -140,7 +239,7 @@ const familyTree = {
                                 children: [
 
                                     {
-                                        id: 18,
+                                        id: 33,
                                         generation: 5,
                                         name: "Sri Sajjagantachar",
                                         details: "",
@@ -148,7 +247,7 @@ const familyTree = {
                                     },
 
                                     {
-                                        id: 19,
+                                        id: 34,
                                         generation: 5,
                                         name: "Sri Rangaachar",
                                         details: "Two wives",
@@ -156,7 +255,7 @@ const familyTree = {
                                         children: [
 
                                             {
-                                                id: 20,
+                                                id: 35,
                                                 generation: 6,
                                                 name: "Sri Venkata (Ranga) Raghavachar",
                                                 details: "From first wife",
@@ -164,7 +263,7 @@ const familyTree = {
                                             },
 
                                             {
-                                                id: 21,
+                                                id: 36,
                                                 generation: 6,
                                                 name: "Sri Seshachar",
                                                 details: "From first wife",
@@ -172,14 +271,14 @@ const familyTree = {
                                             },
 
                                             {
-                                                id: 22,
+                                                id: 37,
                                                 generation: 6,
                                                 name: "Sri (Sataavadaanam) Raamaachar (from first wife)",
                                                 details: "Had two wives (second wife: Venkachchamma)",
                                                 children: [
 
                                                     {
-                                                        id: 23,
+                                                        id: 38,
                                                         generation: 7,
                                                         name: "Sri Krishnamachar",
                                                         details: "",
@@ -187,7 +286,7 @@ const familyTree = {
                                                     },
 
                                                     {
-                                                        id: 24,
+                                                        id: 39,
                                                         generation: 7,
                                                         name: "Sri Narayanachar",
                                                         details: "",
@@ -195,35 +294,35 @@ const familyTree = {
                                                     },
 
                                                     {
-                                                        id: 25,
+                                                        id: 40,
                                                         generation: 7,
                                                         name: "Sri Paarthasaradhi achar",
                                                         details: "Wife: Ranganayakamma",
 
                                                         children: [
                                                             {
-                                                                id: 26,
+                                                                id: 41,
                                                                 generation: 8,
                                                                 name: "Smt Kanaka Lakshmi",
-                                                                details: "Husband: Narashimachar",
+                                                                details: "Husband: Banagiri Narashimachar",
 
                                                                 children: [
                                                                     {
-                                                                        id: 27,
+                                                                        id: 42,
                                                                         generation: 9,
-                                                                        name: "Sri Nagaraj",
+                                                                        name: "Sri Banagiri Nagaraj",
                                                                         details: "Wife: Lalitha",
 
                                                                         children: [
                                                                             {
-                                                                                id: 28,
+                                                                                id: 43,
                                                                                 generation: 10,
                                                                                 name: "Kasturi Rangan",
                                                                                 details: "Wife: Shalini",
 
                                                                                 children: [
                                                                                     {
-                                                                                        id: 29,
+                                                                                        id: 44,
                                                                                         generation: 11,
                                                                                         name: "Samadarshan",
                                                                                         details: ""
@@ -231,20 +330,20 @@ const familyTree = {
                                                                                 ]
                                                                             },
                                                                             {
-                                                                                id: 30,
+                                                                                id: 45,
                                                                                 generation: 10,
                                                                                 name: "Sravana",
                                                                                 details: "Husband: Pavankumar",
 
                                                                                 children: [
                                                                                     {
-                                                                                        id: 31,
+                                                                                        id: 46,
                                                                                         generation: 11,
                                                                                         name: "Vaishnavi",
                                                                                         details: ""
                                                                                     },
                                                                                     {
-                                                                                        id: 32,
+                                                                                        id: 47,
                                                                                         generation: 11,
                                                                                         name: "Soma Shankar",
                                                                                         details: ""
@@ -254,21 +353,21 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 33,
+                                                                        id: 48,
                                                                         generation: 9,
                                                                         name: "Smt Swarna",
                                                                         details: "Husband: Raghu",
 
                                                                         children: [
                                                                             {
-                                                                                id: 34,
+                                                                                id: 49,
                                                                                 generation: 10,
                                                                                 name: "Sashi Kiran",
                                                                                 details: "Wife: Jyotirmayee",
 
                                                                                 children: [
                                                                                     {
-                                                                                        id: 35,
+                                                                                        id: 50,
                                                                                         generation: 11,
                                                                                         name: "Medhavini",
                                                                                         details: ""
@@ -276,7 +375,7 @@ const familyTree = {
                                                                                 ]
                                                                             },
                                                                             {
-                                                                                id: 36,
+                                                                                id: 51,
                                                                                 generation: 10,
                                                                                 name: "Badri",
                                                                                 details: "Wife: Amruthalakshmi"
@@ -284,27 +383,27 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 37,
+                                                                        id: 52,
                                                                         generation: 9,
                                                                         name: "Sri Banagiri Sunder Raj (Chandu)",
                                                                         details: "Wife: Padma",
 
                                                                         children: [
                                                                             {
-                                                                                id: 38,
+                                                                                id: 53,
                                                                                 generation: 10,
                                                                                 name: "Sowmya",
                                                                                 details: "Husband: Pranav Holavanahalli",
 
                                                                                 children: [
                                                                                     {
-                                                                                        id: 39,
+                                                                                        id: 54,
                                                                                         generation: 11,
                                                                                         name: "Shubhang",
                                                                                         details: ""
                                                                                     },
                                                                                     {
-                                                                                        id: 40,
+                                                                                        id: 55,
                                                                                         generation: 11,
                                                                                         name: "Sarang",
                                                                                         details: ""
@@ -312,13 +411,13 @@ const familyTree = {
                                                                                 ]
                                                                             },
                                                                             {
-                                                                                id: 41,
+                                                                                id: 56,
                                                                                 generation: 10,
                                                                                 name: "Swetha Sundar",
                                                                                 details: ""
                                                                             },
                                                                             {
-                                                                                id: 42,
+                                                                                id: 57,
                                                                                 generation: 10,
                                                                                 name: "Amruth",
                                                                                 details: ""
@@ -326,27 +425,27 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 43,
+                                                                        id: 58,
                                                                         generation: 9,
                                                                         name: "Smt Haripriya",
                                                                         details: "Husband: Ramakrishna",
 
                                                                         children: [
                                                                             {
-                                                                                id: 44,
+                                                                                id: 59,
                                                                                 generation: 10,
                                                                                 name: "Ramya",
                                                                                 details: "Husband: Balasubramanyam",
 
                                                                                 children: [
                                                                                     {
-                                                                                        id: 45,
+                                                                                        id: 60,
                                                                                         generation: 11,
                                                                                         name: "Sudharshan Murthy",
                                                                                         details: ""
                                                                                     },
                                                                                     {
-                                                                                        id: 46,
+                                                                                        id: 61,
                                                                                         generation: 11,
                                                                                         name: "Dharmateja",
                                                                                         details: ""
@@ -354,14 +453,14 @@ const familyTree = {
                                                                                 ]
                                                                             },
                                                                             {
-                                                                                id: 47,
+                                                                                id: 62,
                                                                                 generation: 10,
                                                                                 name: "Sudarshan",
                                                                                 details: "Wife: Lavanya",
 
                                                                                 children: [
                                                                                     {
-                                                                                        id: 48,
+                                                                                        id: 63,
                                                                                         generation: 11,
                                                                                         name: "Purujith",
                                                                                         details: ""
@@ -371,7 +470,7 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 49,
+                                                                        id: 64,
                                                                         generation: 9,
                                                                         name: "Prasanna Lakshmi",
                                                                         details: "Husband: Chandrahas"                                                                    
@@ -379,27 +478,27 @@ const familyTree = {
                                                                 ]
                                                             },
                                                             {
-                                                                id: 50,
+                                                                id: 65,
                                                                 generation: 8,
                                                                 name: "Sri Srikanthan",
                                                                 details: "Wife: Saraswathi",
 
                                                                 children: [
                                                                     {
-                                                                        id: 51,
+                                                                        id: 66,
                                                                         generation: 9,
-                                                                        name: "Sri Kishore",
+                                                                        name: "Sri K.S. Kishore",
                                                                         details: "Wife: Radhika",
 
                                                                         children: [
                                                                             {
-                                                                                id: 52,
+                                                                                id: 67,
                                                                                 generation: 10,
                                                                                 name: "Ranjitha",
                                                                                 details: "Husband: Aditya Putru"
                                                                             },
                                                                             {
-                                                                                id: 53,
+                                                                                id: 68,
                                                                                 generation: 10,
                                                                                 name: "Abhiraman",
                                                                                 details: ""
@@ -407,14 +506,14 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 54,
+                                                                        id: 69,
                                                                         generation: 9,
-                                                                        name: "Sri Ravi Kiran",
+                                                                        name: "Sri K.S. Ravi Kiran",
                                                                         details: "Wife: Vandana",
 
                                                                         children: [
                                                                             {
-                                                                                id: 55,
+                                                                                id: 70,
                                                                                 generation: 10,
                                                                                 name: "Nikitha",
                                                                                 details: ""
@@ -422,14 +521,14 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 56,
+                                                                        id: 71,
                                                                         generation: 9,
                                                                         name: "Smt Kalpana",
                                                                         details: "Husband: Dwarakanath (Kishan)",
 
                                                                         children: [
                                                                             {
-                                                                                id: 57,
+                                                                                id: 72,
                                                                                 generation: 10,
                                                                                 name: "Aniruddh",
                                                                                 details: ""
@@ -440,21 +539,21 @@ const familyTree = {
                                                                 ]
                                                             },
                                                             {
-                                                                id: 58,
+                                                                id: 73,
                                                                 generation: 8,
                                                                 name: "Smt Vasantha Lakshmi",
                                                                 details: "Husband: S.R. Ramachandran",
 
                                                                 children: [
                                                                     {
-                                                                        id: 59,
+                                                                        id: 74,
                                                                         generation: 9,
-                                                                        name: "Sri Srinivasan",
+                                                                        name: "Sri S.R. Srinivasan",
                                                                         details: "Wife: Vanamala",
 
                                                                         children: [
                                                                             {
-                                                                                id: 60,
+                                                                                id: 75,
                                                                                 generation: 10,
                                                                                 name: "Bharath",
                                                                                 details: "Wife: Sahitya Soudamini"
@@ -462,26 +561,26 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 61,
+                                                                        id: 76,
                                                                         generation: 9,
-                                                                        name: "Sri Ramesh Babu",
+                                                                        name: "Sri S.R. Ramesh Babu",
                                                                         details: ""
                                                                     },                                                                    
                                                                     {
-                                                                        id: 62,
+                                                                        id: 77,
                                                                         generation: 9,
                                                                         name: "Smt Amruthavally",
                                                                         details: "Husband: Sri Krishna Ananth Sharma",
 
                                                                         children: [
                                                                             {
-                                                                                id: 63,
+                                                                                id: 78,
                                                                                 generation: 10,
                                                                                 name: "Madhuri",
                                                                                 details: "Husband: Susheel",
                                                                                 children: [
                                                                                     {
-                                                                                        id: 64,
+                                                                                        id: 79,
                                                                                         generation: 11,
                                                                                         name: "Shruthi",
                                                                                         details: ""
@@ -490,7 +589,7 @@ const familyTree = {
                                                                                 
                                                                             },
                                                                             {
-                                                                                id: 65,
+                                                                                id: 80,
                                                                                 generation: 10,
                                                                                 name: "Srinidhi",
                                                                                 details: ""
@@ -498,20 +597,20 @@ const familyTree = {
                                                                         ]
                                                                     },                                                                    
                                                                     {
-                                                                        id: 66,
+                                                                        id: 81,
                                                                         generation: 9,
-                                                                        name: "Sri Mohan",
+                                                                        name: "Sri S.R. Mohan",
                                                                         details: "Wife: Rajya Lakshmi",
 
                                                                         children: [
                                                                             {
-                                                                                id: 67,
+                                                                                id: 82,
                                                                                 generation: 10,
                                                                                 name: "Akhila",
                                                                                 details: ""
                                                                             },
                                                                             {
-                                                                                id: 68,
+                                                                                id: 83,
                                                                                 generation: 10,
                                                                                 name: "Apporva",
                                                                                 details: ""
@@ -521,26 +620,26 @@ const familyTree = {
                                                                 ]
                                                             },
                                                             {
-                                                                id: 69,
+                                                                id: 84,
                                                                 generation: 8,
                                                                 name: "Smt Jaya Lakshmi",
                                                                 details: "Husband: Prabandhan Narayana",
 
                                                                 children: [
                                                                     {
-                                                                        id: 70,
+                                                                        id: 85,
                                                                         generation: 9,
-                                                                        name: "Smt Sandhya Rani",
+                                                                        name: "Smt Sandhya",
                                                                         details: "Husband: Vembar Rajesh",
                                                                         children: [
                                                                             {
-                                                                                id: 71,
+                                                                                id: 86,
                                                                                 generation: 10,
                                                                                 name: "Kavya",
                                                                                 details: ""
                                                                             },
                                                                             {
-                                                                                id: 72,
+                                                                                id: 87,
                                                                                 generation: 10,
                                                                                 name: "Kruthi",
                                                                                 details: ""
@@ -548,14 +647,14 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 73,
+                                                                        id: 88,
                                                                         generation: 9,
                                                                         name: "Smt Vandana",
                                                                         details: "Husband: Ravi Kiran",
 
                                                                         children: [
                                                                             {
-                                                                                id: 74,
+                                                                                id: 89,
                                                                                 generation: 10,
                                                                                 name: "Nikitha",
                                                                                 details: ""
@@ -565,26 +664,26 @@ const familyTree = {
                                                                 ]
                                                             },
                                                             {
-                                                                id: 75,
+                                                                id: 90,
                                                                 generation: 8,
                                                                 name: "Smt Krishnaveni",
                                                                 details: "Husband: Eyunni Parthasaradhi Iyyangar",
 
                                                                 children: [
                                                                     {
-                                                                        id: 76,
+                                                                        id: 91,
                                                                         generation: 9,
                                                                         name: "Sri Uday Kiran",
                                                                         details: "Wife: Sangeetha",
                                                                         children: [
                                                                             {
-                                                                                id: 77,
+                                                                                id: 92,
                                                                                 generation: 10,
                                                                                 name: "Shravya",
                                                                                 details: ""
                                                                             },
                                                                             {
-                                                                                id: 78,
+                                                                                id: 93,
                                                                                 generation: 10,
                                                                                 name: "Sruthi",
                                                                                 details: ""
@@ -592,20 +691,20 @@ const familyTree = {
                                                                         ]
                                                                     },
                                                                     {
-                                                                        id: 79,
+                                                                        id: 94,
                                                                         generation: 9,
                                                                         name: "Smt Mallika",
                                                                         details: "Husband: Sampath Kumar",
 
                                                                         children: [
                                                                             {
-                                                                                id: 80,
+                                                                                id: 95,
                                                                                 generation: 10,
                                                                                 name: "Manasa",
                                                                                 details: ""
                                                                             },
                                                                             {
-                                                                                id: 81,
+                                                                                id: 96,
                                                                                 generation: 10,
                                                                                 name: "Mahita",
                                                                                 details: ""
@@ -617,13 +716,13 @@ const familyTree = {
                                                         ]
                                                     },
                                                     {
-                                                        id: 82,
+                                                        id: 97,
                                                         generation: 7,
                                                         name: "Sri Anegondi Seshamma",
                                                         details: "",
                                                     },
                                                     {
-                                                        id: 83,
+                                                        id: 98,
                                                         generation: 7,
                                                         name: "Smt Kanakamma",
                                                         details: "",

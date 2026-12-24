@@ -25,6 +25,14 @@ h3 {
     margin-bottom: 10px;
 }
 
+#templeInfo {
+    margin-top: 2em;
+}
+
+#treeHeading {
+    margin-top: 2em;
+}
+
 /* Tree container */
 .tree {
     padding: 5px;
@@ -125,7 +133,9 @@ h3 {
 
 <body>
 
-<h3 id="treeHeading"></h3>
+<h3 id="treeInfo"></h3>
+<div id="templeInfo"></div>
+<div id="treeHeading"></div>
 
 <div class="tree">
     <ul id="familyTree"></ul>
@@ -137,6 +147,12 @@ h3 {
 <script>
 
 /* Display heading */
+document.getElementById("treeInfo").textContent =
+    familyTree.info
+
+document.getElementById("templeInfo").textContent =
+    familyTree.temple
+
 document.getElementById("treeHeading").textContent =
     familyTree.name + " " + familyTree.note;
 
